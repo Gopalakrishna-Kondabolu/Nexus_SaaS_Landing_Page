@@ -1,0 +1,73 @@
+.nexus-kpi {
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-4);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.nexus-kpi:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+
+.nexus-kpi__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.nexus-kpi__label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.nexus-kpi__delta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.nexus-kpi__delta--up {
+  background-color: var(--status-success-bg);
+  color: var(--status-success-text);
+}
+
+.nexus-kpi__delta--down {
+  background-color: var(--status-danger-bg);
+  color: var(--status-danger-text);
+}
+
+.nexus-kpi__bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.nexus-kpi__value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--text-primary);
+}
+
+.nexus-kpi__comparison {
+  margin-top: 0.35rem;
+  font-size: 0.775rem;
+  color: var(--text-muted);
+}
+
+.nexus-kpi__sparkline {
+  flex-shrink: 0;
+}
